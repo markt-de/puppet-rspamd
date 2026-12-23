@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [2.2.0] - 2026-12-23
+
+### Added
+- Dependency [marktlib](https://github.com/markt-de/puppet-marktlib)
+
+### Changed
+- Update PDK to 3.4.0 (using custom templates)
+- Update module dependencies (also fixes [#20])
+- Update OS support
+
+### Fixed
+- Fix unit tests
+
 ## [2.1.0] - 2023-08-08
 
 ### Changed
@@ -87,7 +100,8 @@ This version removes `rmilter` support in favor of the `rspamd_proxy` [milter su
 ## Version 0.1.0 (unreleased)
 Initial development, was not used or tested on a production system
 
-[Unreleased]: https://github.com/markt-de/puppet-rspamd/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/markt-de/puppet-rspamd/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/markt-de/puppet-rspamd/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/markt-de/puppet-rspamd/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/markt-de/puppet-rspamd/compare/v1.3.0...v2.0.0
 [1.3.0]: https://github.com/markt-de/puppet-rspamd/compare/v1.2.0...v1.3.0
@@ -98,6 +112,7 @@ Initial development, was not used or tested on a production system
 [1.0.0]: https://github.com/markt-de/puppet-rspamd/compare/v0.2.1...v1.0.0
 [0.2.1]: https://github.com/markt-de/puppet-rspamd/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/markt-de/puppet-rspamd/compare/1980687...v0.2.0
+[#20]: https://github.com/markt-de/puppet-rspamd/issues/20
 [#16]: https://github.com/markt-de/puppet-rspamd/pull/16
 [#15]: https://github.com/markt-de/puppet-rspamd/pull/15
 [#14]: https://github.com/markt-de/puppet-rspamd/pull/14
