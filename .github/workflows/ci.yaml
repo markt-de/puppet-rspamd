@@ -27,7 +27,7 @@ jobs:
           apt-get --yes install build-essential
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Run pdk validate
         run: pdk validate --format=text --puppet-version ${{ matrix.puppet_version }}
@@ -39,7 +39,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: ['rocky8', 'ub2004', 'ub2204', 'ub2404', 'deb11', 'deb12']
+        os: ['rocky8', 'rocky9', 'rocky10', 'ub2204', 'ub2404', 'ub2604', 'deb12', 'deb13']
         puppet_version: [8]
 
     name: Acceptance / ${{ matrix.os }} / Puppet ${{ matrix.puppet_version }}
@@ -54,7 +54,7 @@ jobs:
           sudo service docker restart
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
